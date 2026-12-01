@@ -1,0 +1,11 @@
+CHEMVLABS 2024 — DIRECT VIEW
+
+1. Double-click index.html.
+2. Your normal browser will open the refreshed ChemVLabs website.
+
+No installation, account, internet connection, or local server is needed.
+
+This version intentionally has no videos. It uses a guided four-step learning path instead:
+Observe → Predict → Reason → Reflect.
+
+For project details, see README.md.
